@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.1](https://github.com/ConsciousExplorer/avro-datagen/compare/v0.6.0...v0.6.1) (2026-12-18)
+
+
+### Documentation
+
+* add CLAUDE.md for working in the repo ([#39](https://github.com/ConsciousExplorer/avro-datagen/issues/39)) ([2603323](https://github.com/ConsciousExplorer/avro-datagen/commit/2603323b0e1dd8fdf03aa733b18b3dd01d60410d))
+
 ## [0.6.0](https://github.com/ConsciousExplorer/avro-datagen/compare/v0.5.0...v0.6.0) (2026-10-04)
 
 
